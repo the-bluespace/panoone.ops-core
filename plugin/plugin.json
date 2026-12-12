@@ -1,0 +1,139 @@
+{
+  "manifestVersion": 1,
+  "version": "0.1.0",
+  "publisher": "panoone",
+  "license": "LicenseRef-PanoOne",
+  "engines": {
+    "panoone": ">=0.7.0-0 <2.0.0",
+    "pluginApi": "~0.1.0"
+  },
+  "platforms": [
+    "any"
+  ],
+  "id": "panoone.ops-core",
+  "displayName": {
+    "en": "Core operations",
+    "zh-CN": "核心操作",
+    "ja": "コア操作",
+    "es": "Operaciones básicas"
+  },
+  "description": {
+    "en": "Default metadata processing operations.",
+    "zh-CN": "默认元信息处理操作。",
+    "ja": "既定のメタデータ処理操作。",
+    "es": "Operaciones predeterminadas de procesamiento de metadatos."
+  },
+  "runtime": {
+    "type": "python",
+    "entry": "main.py"
+  },
+  "activation": [],
+  "contributes": {
+    "operations": [
+      {
+        "name": "filter_image_type"
+      },
+      {
+        "name": "random_sample"
+      },
+      {
+        "name": "normalize_fields"
+      },
+      {
+        "name": "deduplicate"
+      },
+      {
+        "name": "remove_missing_fields"
+      },
+      {
+        "name": "only_pano"
+      },
+      {
+        "name": "only_perspective"
+      },
+      {
+        "name": "filter_year"
+      },
+      {
+        "name": "filter_date_range"
+      },
+      {
+        "name": "filter_by_polygon"
+      },
+      {
+        "name": "filter_by_csv_points"
+      },
+      {
+        "name": "filter_by_interval"
+      },
+      {
+        "name": "filter_by_point_distance"
+      },
+      {
+        "name": "resample_grid"
+      },
+      {
+        "name": "select_group_images"
+      },
+      {
+        "name": "analyze_history"
+      },
+      {
+        "name": "analyze_density"
+      },
+      {
+        "name": "split_by_time"
+      },
+      {
+        "name": "split_by_grid"
+      },
+      {
+        "name": "sample_by_frac"
+      },
+      {
+        "name": "sample_count"
+      },
+      {
+        "name": "sample_by_sequence"
+      },
+      {
+        "name": "filter_by_random_sequence"
+      },
+      {
+        "name": "filter_by_sequence_txt"
+      },
+      {
+        "name": "filter_by_ids"
+      },
+      {
+        "name": "filter_by_labels"
+      },
+      {
+        "name": "filter_copyright"
+      },
+      {
+        "name": "filter_capture_type"
+      },
+      {
+        "name": "filter_heading"
+      },
+      {
+        "name": "filter_dimensions"
+      },
+      {
+        "name": "filter_by_keyvalue"
+      },
+      {
+        "name": "filter_by_shape"
+      }
+    ],
+    "i18n": "i18n"
+  },
+  "files": {
+    "i18n/en.json": "4a68d3fc76f7fb9a74f35e3f71105559ffa2d22c4f2547dd7b7f436266d37a9c",
+    "i18n/es.json": "847fff1e3340f7b0f4a7a49b62561ab3cf1f7f24146ae5e5de015767a17a0a48",
+    "i18n/ja.json": "c539c620dea065b5603391972c62c003d9c4a6394ba700394955a6fac1926507",
+    "i18n/zh-CN.json": "85b0ad41d897ee7109081e685f1fd90c1613457c71b6ee77f39a4651dbd505fc",
+    "main.py": "6db551c5a7473592f360f39125fbc8e83843d998ce87fa339bb686fd0a3375cc"
+  }
+}
